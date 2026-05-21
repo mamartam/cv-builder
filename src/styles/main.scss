@@ -1,8 +1,5 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+@use "./base/index" as base;
+@use "./utils/index" as utils;
 
 body {
   width: 100%;
